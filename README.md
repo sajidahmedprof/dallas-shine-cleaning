@@ -1,4 +1,5 @@
-# Dallas Shine Cleaning Co. — Demo Website
+<<<<<<< HEAD
+
 
 A responsive React + Vite cleaning-business website concept with a Supabase quote-request form, prepared for Render Static Site deployment.
 
@@ -116,3 +117,6 @@ dallas-shine-cleaning/
 └── supabase/
     └── schema.sql
 ```
+=======
+
+>>>>>>> b61d66e520ae3a607932fcf025ebd9d6d3941d91
